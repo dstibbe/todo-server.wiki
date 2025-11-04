@@ -50,12 +50,13 @@ In my case it returned the following:
 <img width="920" height="533" alt="image" src="https://github.com/user-attachments/assets/087b0f1c-0789-4b65-aad8-bd868b62ff99" />
 
 
+## Troubleshooting
 
+If the connection with the MCP server fails, a warning signal shows:
 
+<img width="632" height="179" alt="image" src="https://github.com/user-attachments/assets/e355448b-7fb8-472c-a195-8cc88557f552" />
 
+Clicking on the signal icon opens the output console
 
-
-
-
-
+<img width="1341" height="342" alt="image" src="https://github.com/user-attachments/assets/11eba50a-5939-4635-a82a-37fd53dff191" />
 
