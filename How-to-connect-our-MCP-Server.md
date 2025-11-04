@@ -64,7 +64,7 @@ Clicking on the signal icon opens the output console
 
 Read the output to see what is wrong
 
-## Editing MCP json
+### Editing MCP json
 
 When editing the `mcp.json` to edit the mcp server connection.
 After modifying, use the controls to restart the client (or server if it is a stdio connection)
