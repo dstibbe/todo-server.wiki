@@ -9,7 +9,8 @@ In this page we will describe how to connect the MCP server to the Copilot agent
 
 Open Visual Studio Code Copilot and put it in `Agent` mode.
 
-<img width="1506" height="1011" alt="image" src="https://github.com/user-attachments/assets/fa293338-b005-407a-8d0a-d4236df0e9b0" />
+<img width="1506" height="330" alt="image" src="https://github.com/user-attachments/assets/9785e600-9b41-4173-9e50-e44e88fb2a78" />
+
 
 
 
