@@ -21,6 +21,10 @@ Enter the `Configure Tools` menu
 In the `Configure Tools` menu, enter `Add MCP Server...`
 <img width="1388" height="530" alt="image" src="https://github.com/user-attachments/assets/95c24771-cc9a-479f-a1a8-75e828a8d40a" />
 
+Select `HTTP Server`
+<img width="1391" height="523" alt="image" src="https://github.com/user-attachments/assets/3685ce23-32a2-4a2b-aab8-caf386542d8d" />
+
+
 
 
 
