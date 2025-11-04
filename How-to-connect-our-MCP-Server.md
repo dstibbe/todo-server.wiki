@@ -56,7 +56,17 @@ If the connection with the MCP server fails, a warning signal shows:
 
 <img width="632" height="179" alt="image" src="https://github.com/user-attachments/assets/e355448b-7fb8-472c-a195-8cc88557f552" />
 
+
+### Console
 Clicking on the signal icon opens the output console
 
 <img width="1341" height="342" alt="image" src="https://github.com/user-attachments/assets/11eba50a-5939-4635-a82a-37fd53dff191" />
+
+Read the output to see what is wrong
+
+## Editing MCP json
+
+When editing the `mcp.json` to edit the mcp server connection.
+After modifying, use the controls to restart the client (or server if it is a stdio connection)
+<img width="681" height="377" alt="image" src="https://github.com/user-attachments/assets/94c4c384-a5b8-4877-84aa-1882fda634eb" />
 
